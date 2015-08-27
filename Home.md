@@ -1,2 +1,3 @@
 React Scaffolding
 
+* [Resources](./resources)
