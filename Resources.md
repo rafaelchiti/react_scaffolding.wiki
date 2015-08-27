@@ -11,6 +11,7 @@
 * Excellent toturial [Why React is awesome..](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome)
 
 * Why React scales [Vjeux talk](http://blog.vjeux.com/2014/javascript/why-does-react-scale-jsconf.html)
+
 ## On Flux
 
 * First introduction to the community [link](https://www.youtube.com/watch?list=PLb0IAmt7-GS188xDYE-u1ShQmFFGbrk0v&t=621&v=nYkdrAPrdcw)
@@ -25,3 +26,8 @@
 * CSS Modules, one of the approaches for doing css in js [link](https://github.com/css-modules/css-modules)
 
 * Reuse COMPONENTS! no styles [link](https://www.youtube.com/watch?v=zSYo7m5kGHQ)
+
+## On functional approaches for UI
+
+* Andre Staltz [What if the user was a function](https://www.youtube.com/watch?v=1zj7M1LnJV4)
+
