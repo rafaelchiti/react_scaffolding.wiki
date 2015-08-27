@@ -30,6 +30,7 @@
 ## On functional approaches for UI
 
 * Andre Staltz [What if the user was a function](https://www.youtube.com/watch?v=1zj7M1LnJV4)
+* Virtual DOM, Model View Intent [Andre Staltz](http://futurice.com/blog/reactive-mvc-and-the-virtual-dom)
 
 ## On Javascript! 
 
