@@ -1,16 +1,17 @@
-# On building tools (Webpack)
+## On building tools (Webpack)
 
 * Cookbook [Link](https://christianalfoni.github.io/react-webpack-cookbook/)
 * Pete Hunt talk on Instragram [link](https://www.youtube.com/watch?v=VkTCL6Nqm6Y)
 
 
-# On React
+## On React
 
 * Excellent talk about React, it beginnings [Rethinking best practices](https://www.youtube.com/watch?v=x7cQ3mrcKaY)
 
 * Excellent toturial [Why React is awesome..](http://jlongster.com/Removing-User-Interface-Complexity,-or-Why-React-is-Awesome)
 
-# On Flux
+* Why React scales [Vjeux talk](http://blog.vjeux.com/2014/javascript/why-does-react-scale-jsconf.html)
+## On Flux
 
 * First introduction to the community [link](https://www.youtube.com/watch?list=PLb0IAmt7-GS188xDYE-u1ShQmFFGbrk0v&t=621&v=nYkdrAPrdcw)
 
@@ -18,5 +19,9 @@
 * Redux docs [link](http://rackt.github.io/redux/)
 
 
+## On Styles
 
+* Vjeux talk, css in js. [link](http://blog.vjeux.com/2014/javascript/react-css-in-js-nationjs.html)
+* CSS Modules, one of the approaches for doing css in js [link](https://github.com/css-modules/css-modules)
 
+* Reuse COMPONENTS! no styles [link](https://www.youtube.com/watch?v=zSYo7m5kGHQ)
