@@ -38,4 +38,5 @@
 
 ## On "Software"
 
-* Easy vs Simple! [Simple matters](https://www.youtube.com/watch?v=rI8tNMsozo0)
+* Easy vs Simple! [Simple matters - Rick Hickey](https://www.youtube.com/watch?v=rI8tNMsozo0)
+* Hammock Driven Development, Rick Hickey [link](https://www.youtube.com/watch?v=f84n5oFoZBc)
