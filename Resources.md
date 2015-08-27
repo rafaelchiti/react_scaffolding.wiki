@@ -31,3 +31,6 @@
 
 * Andre Staltz [What if the user was a function](https://www.youtube.com/watch?v=1zj7M1LnJV4)
 
+## On Javascript! 
+
+* Event loop. [What the heck is the event loop anyway](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
