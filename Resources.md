@@ -2,7 +2,7 @@
 
 * Cookbook [Link](https://christianalfoni.github.io/react-webpack-cookbook/)
 * Pete Hunt talk on Instragram [link](https://www.youtube.com/watch?v=VkTCL6Nqm6Y)
-
+* Babel & ES6 [Javascript transformation](https://www.youtube.com/watch?v=rKuNbEwoQfQ)
 
 ## On React
 
