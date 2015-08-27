@@ -27,6 +27,7 @@
 
 * Vjeux talk, css in js. [link](http://blog.vjeux.com/2014/javascript/react-css-in-js-nationjs.html)
 * CSS Modules, one of the approaches for doing css in js [link](https://github.com/css-modules/css-modules)
+* CSS Modules, article [link](http://glenmaddern.com/articles/css-modules)
 
 * Reuse COMPONENTS! no styles [link](https://www.youtube.com/watch?v=zSYo7m5kGHQ)
 
