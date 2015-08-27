@@ -19,6 +19,9 @@
 * Redux, the implementation of flux of choice. [link](https://www.youtube.com/watch?v=xsSnOQynTHs]
 * Redux docs [link](http://rackt.github.io/redux/)
 
+## On immutability with React
+
+* Excellent talk from Lee Byron, even if not using immutable.js is worth watching. [Immutable Data](https://www.youtube.com/watch?v=I7IdS-PbEgI)
 
 ## On Styles
 
@@ -34,3 +37,7 @@
 ## On Javascript! 
 
 * Event loop. [What the heck is the event loop anyway](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
+
+## On "Software"
+
+* Easy vs Simple! [Simple matters](https://www.youtube.com/watch?v=rI8tNMsozo0)
